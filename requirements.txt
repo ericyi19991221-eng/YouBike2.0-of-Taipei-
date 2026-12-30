@@ -1,0 +1,14 @@
+requests
+pandas
+numpy
+SQLAlchemy
+# 鎖定 1.2.0（純 Python 版本），避免新版含未簽署 .pyd 在 Windows 觸發智慧型應用程式控制封鎖
+pygeohash==1.2.0
+scipy
+# 圖 4 單獨執行腳本使用 boxplot(tick_labels=...)，需 matplotlib 3.9 以上
+matplotlib>=3.9
+folium
+lightgbm
+# Streamlit Community Cloud 互動式儀表板套件
+streamlit>=1.60
+plotly>=5.22
